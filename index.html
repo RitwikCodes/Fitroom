@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pick an outfit from your own wardrobe for today's event.">
+<title>Fitroom — Your wardrobe</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><nav><a class="brand" href="#home"><span class="brandMark" aria-hidden="true"><span>F</span></span><span>Fitroom</span></a><div class="links"><a id="homeLink" href="#home">Home</a><a id="outfitsLink" href="#outfits">Outfits</a><button class="button outline" id="openWardrobe">My wardrobe</button></div></nav></header>
+<main>
+<section class="bento" id="homePlanner"><div class="intro"><h1>What to<br>wear today.</h1><p>Choose Casual or Formal to see an outfit from your wardrobe.</p></div>
+<div class="planner"><fieldset><legend>Dress code</legend><div class="modes"><button type="button" class="button" data-home-mode="Casual">Casual</button><button type="button" class="button" data-home-mode="Formal">Formal</button></div></fieldset></div></section>
+<div class="heading"><h2 id="resultTitle">Today’s outfits</h2><span class="muted" id="resultMeta"></span></div>
+<p class="galleryIntro" id="galleryIntro" hidden>Choose a dress code. Open any outfit to see its clothes up close.</p>
+<div id="galleryFilters" class="modes" aria-label="Filter outfits" hidden><button class="button" data-filter="All">All</button><button class="button" data-filter="Casual">Casual</button><button class="button" data-filter="Formal">Formal</button></div>
+<div class="grid" id="results" aria-live="polite"></div>
+</main>
+<footer>
+  <div class="footerInner">
+    <div class="footerIdentity"><a class="brand" href="#home"><span class="brandMark" aria-hidden="true"><span>F</span></span><span>Fitroom</span></a>
+      <p class="styleQuote">“Good style starts with wearing what feels like you.”</p>
+    </div>
+    <div class="footerCredit">
+      <strong>Built by Ritwik</strong>
+      <div class="footerLinks">
+        <a href="https://github.com/RitwikCodes">GitHub</a>
+        <a href="https://www.linkedin.com/in/ritwik-1b1032441/">LinkedIn</a>
+        <a href="mailto:19.ritwik@gmail.com">19.ritwik@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<dialog id="detail"><div class="dialogHead"><h2 id="detailTitle">Outfit details</h2><button class="button outline" data-close="detail">Close</button></div><div class="detailLayout" id="detailContent"></div></dialog>
+<dialog id="garmentPreview" aria-labelledby="garmentPreviewTitle"><div class="dialogHead"><h2 id="garmentPreviewTitle">Garment photo</h2><button class="button outline" data-close="garmentPreview">Close</button></div><div id="garmentPreviewImage"></div></dialog>
+<dialog id="wardrobe"><div class="dialogHead"><h2>My wardrobe</h2><button class="button outline" data-close="wardrobe">Close</button></div>
+<form id="addForm"><label>Garment photo<input name="photo" type="file" accept="image/*" required></label><label>Item name<input required name="name" maxlength="60" placeholder="e.g. Olive overshirt"></label><label>Category<select name="category"><option>Top</option><option>Bottom</option><option>Jacket</option><option>Shoes</option><option>Socks</option><option>Accessory</option></select></label><label>Dress code<select name="mode"><option>Casual</option><option>Formal</option><option>Both</option></select></label><label>Color<select name="color" id="colors"></select></label><button class="button">Add clothes</button><span class="muted">Uploads are stored in this browser.</span><output id="status" role="status"></output></form>
+<div class="closet" id="closet"></div></dialog>
+<script src="app.js" defer></script></body></html>
+
+
+
+
+
+
+
+
