@@ -1,4 +1,4 @@
-Fitroom
+
 Fitroom is a personal wardrobe prototype. It helps you answer a simple question: what should I wear today from the clothes I already own?
 Features
 - Choose Casual or Formal on Home to get a recommended outfit and a short styling note.
